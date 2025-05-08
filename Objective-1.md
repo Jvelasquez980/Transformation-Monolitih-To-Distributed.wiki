@@ -1,6 +1,6 @@
-Deployment of the monolitith app
+# Deployment of the monolitith app
 
-El primer objetivo consistió en desplegar la aplicación monolítica BookStore (desarrollada en Flask + MySQL y contenida con Docker) en una instancia EC2 en AWS. Se configuró un dominio propio, se integró un certificado SSL usando Let’s Encrypt y se utilizó NGINX como proxy inverso.
+- The first objective was to deploy the BookStore monolithic application (developed in Flask + MySQL and contained with Docker) on an EC2 instance on AWS. A dedicated domain was set up, an SSL certificate was integrated using Let's Encrypt, and NGINX was used as a reverse proxy.
 
 ## Insfrastructure
 
