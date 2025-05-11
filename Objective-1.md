@@ -41,6 +41,9 @@ docker-compose up -d
 - We maded a register "A" pointing the public IP of the EC2 instance
 
 ### 5. NGINX Configuration
+```bash
+sudo nano /etc/nginx/sites-available/bookstore
+```
 ```nginx
 server {
     server_name proyecto2telematica.online;
