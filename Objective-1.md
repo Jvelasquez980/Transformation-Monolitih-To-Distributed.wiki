@@ -43,6 +43,23 @@ docker-compose up -d
 ### 5. NGINX Configuration
 ```nginx
 server {
+    server_name proyecto2telematica.online;
+
+    location / {
+        proxy_pass http://localhost:5000;
+        proxy_set_header Host $host;
+        proxy_set_header X-Real-IP $remote_addr;
+    }
+
+    listen 443 ssl; # managed by Certbot
+    ssl_certificate /etc/letsencrypt/live/proyecto2telematica.online/fullchain.pem; # managed by Certbot
+    ssl_certificate_key /etc/letsencrypt/live/proyecto2telematica.online/privkey.pem; # managed by Certbot
+    include /etc/letsencrypt/options-ssl-nginx.conf; # managed by Certbot
+    ssl_dhparam /etc/letsencrypt/ssl-dhparams.pem; # managed by Certbot
+
+
+}
+server {
     listen 80;
     server_name proyecto2telematica.online;
 
@@ -52,6 +69,7 @@ server {
         proxy_set_header X-Real-IP $remote_addr;
     }
 }
+
 ```
 - Activation
 ```bash
