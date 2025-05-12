@@ -89,7 +89,7 @@ sudo certbot --nginx -d proyecto2telematica.online
 - https://proyecto2telematica.online
 
 
-## Architecture
+## 7. Architecture
 
 ![arquitecturaobj1](https://github.com/user-attachments/assets/d1cbebc7-20d0-48aa-be27-9983d8877e66)
 
