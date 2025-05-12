@@ -161,7 +161,7 @@ Use the Launch Template with the custom AMI
 - Monitors instance health and automatically replaces failed instances
 - Is connect with the Load Balancer and is capable of distributed the incoming traffic between all the instances
 
-## 5. Architecture
+## 7. Architecture
 
 ![image](https://github.com/user-attachments/assets/e4961334-069e-4762-a050-e0d2caf62731)
 
