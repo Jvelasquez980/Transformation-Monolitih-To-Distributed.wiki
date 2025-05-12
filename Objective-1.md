@@ -88,3 +88,9 @@ sudo certbot --nginx -d proyecto2telematica.online
 ## Final Result 
 - https://proyecto2telematica.online
 
+
+## Architecture
+
+![arquitecturaobj1](https://github.com/user-attachments/assets/d1cbebc7-20d0-48aa-be27-9983d8877e66)
+
+
