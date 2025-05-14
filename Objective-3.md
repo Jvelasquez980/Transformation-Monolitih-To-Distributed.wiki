@@ -6,4 +6,5 @@ o Microservicio 3: Compra, Pago y Entrega de libros que se venden por la platafo
 
 
 ## Architecture
-![image](https://github.com/user-attachments/assets/991a3112-445c-4ace-8ed9-e17f8eb7c0c4)
+![image](https://github.com/user-attachments/assets/af4ed2ed-ff9f-4942-9134-cd31f6a7949a)
+
