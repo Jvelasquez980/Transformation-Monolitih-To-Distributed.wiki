@@ -143,18 +143,18 @@ FLUSH PRIVILEGES;
 ## Launch Templates
 - We basically select the same values from the base instance
 ## Load Balancer
-- This load balancer was made with http and https traffic in their SG.
+- This load balancer allows http and https traffic in their SG.
 - Also we made the target grops for each protocol.
 ## Auto Scaling Group
 Use the Launch Template with the custom AMI
 
-- Capacity:
+- Capacity: 80% CPU usage
 
-- Minimum: 2 instance
+- Minimum: 1 instance
 
 - Desired: 1
 
-- Maximum: 4
+- Maximum: 3
 
 - Configured to distribute instances across multiple Availability Zones
 
